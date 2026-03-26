@@ -16,7 +16,7 @@ export default function Home() {
   };
 
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-[#1A1A2E]">
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-[#1A1A2E] to-[#0F3460] text-white py-20 px-6">
         <div className="max-w-6xl mx-auto text-center">
@@ -37,12 +37,12 @@ export default function Home() {
       </section>
 
       {/* Problem Statement */}
-      <section className="py-16 px-6 bg-gray-50">
+      <section className="py-16 px-6 bg-[#16213E]">
         <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-3xl md:text-4xl font-bold mb-6 text-gray-900">
+          <h2 className="text-3xl md:text-4xl font-bold mb-6 text-white">
             Sales Teams Are Drowning in Manual Work
           </h2>
-          <p className="text-lg text-gray-700 leading-relaxed">
+          <p className="text-lg text-gray-300 leading-relaxed">
             Your reps spend 65% of their time on admin tasks — logging calls, sending follow-ups, updating the CRM — instead of selling. Meanwhile, hot leads slip through the cracks, response times suffer, and revenue opportunities vanish.
           </p>
         </div>
@@ -51,48 +51,48 @@ export default function Home() {
       {/* Key Features */}
       <section className="py-20 px-6">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-4xl md:text-5xl font-bold text-center mb-16 text-gray-900">
+          <h2 className="text-4xl md:text-5xl font-bold text-center mb-16 text-white">
             Everything You Need to Scale Sales
           </h2>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-            <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-100 hover:shadow-xl transition-shadow">
+            <div className="bg-[#16213E] p-8 rounded-xl shadow-lg border border-[#0F3460] hover:shadow-xl transition-shadow">
               <div className="w-14 h-14 bg-[#E94560] rounded-lg flex items-center justify-center mb-4">
                 <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
                 </svg>
               </div>
-              <h3 className="text-xl font-bold mb-3 text-gray-900">Instant Lead Routing</h3>
-              <p className="text-gray-600">AI assigns leads to the right rep in seconds based on territory, expertise, and availability.</p>
+              <h3 className="text-xl font-bold mb-3 text-white">Instant Lead Routing</h3>
+              <p className="text-gray-300">AI assigns leads to the right rep in seconds based on territory, expertise, and availability.</p>
             </div>
 
-            <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-100 hover:shadow-xl transition-shadow">
+            <div className="bg-[#16213E] p-8 rounded-xl shadow-lg border border-[#0F3460] hover:shadow-xl transition-shadow">
               <div className="w-14 h-14 bg-[#E94560] rounded-lg flex items-center justify-center mb-4">
                 <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                 </svg>
               </div>
-              <h3 className="text-xl font-bold mb-3 text-gray-900">Smart Follow-Ups</h3>
-              <p className="text-gray-600">Automatically send personalized emails at the perfect time to keep deals moving forward.</p>
+              <h3 className="text-xl font-bold mb-3 text-white">Smart Follow-Ups</h3>
+              <p className="text-gray-300">Automatically send personalized emails at the perfect time to keep deals moving forward.</p>
             </div>
 
-            <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-100 hover:shadow-xl transition-shadow">
+            <div className="bg-[#16213E] p-8 rounded-xl shadow-lg border border-[#0F3460] hover:shadow-xl transition-shadow">
               <div className="w-14 h-14 bg-[#E94560] rounded-lg flex items-center justify-center mb-4">
                 <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
                 </svg>
               </div>
-              <h3 className="text-xl font-bold mb-3 text-gray-900">Real-Time Analytics</h3>
-              <p className="text-gray-600">Track pipeline health, conversion rates, and rep performance with actionable insights.</p>
+              <h3 className="text-xl font-bold mb-3 text-white">Real-Time Analytics</h3>
+              <p className="text-gray-300">Track pipeline health, conversion rates, and rep performance with actionable insights.</p>
             </div>
 
-            <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-100 hover:shadow-xl transition-shadow">
+            <div className="bg-[#16213E] p-8 rounded-xl shadow-lg border border-[#0F3460] hover:shadow-xl transition-shadow">
               <div className="w-14 h-14 bg-[#E94560] rounded-lg flex items-center justify-center mb-4">
                 <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" />
                 </svg>
               </div>
-              <h3 className="text-xl font-bold mb-3 text-gray-900">CRM Integration</h3>
-              <p className="text-gray-600">Syncs seamlessly with Salesforce, HubSpot, and Pipedrive — no data migration needed.</p>
+              <h3 className="text-xl font-bold mb-3 text-white">CRM Integration</h3>
+              <p className="text-gray-300">Syncs seamlessly with Salesforce, HubSpot, and Pipedrive — no data migration needed.</p>
             </div>
           </div>
         </div>
@@ -135,48 +135,48 @@ export default function Home() {
       {/* Pricing */}
       <section id="pricing" className="py-20 px-6">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-4xl md:text-5xl font-bold text-center mb-4 text-gray-900">
+          <h2 className="text-4xl md:text-5xl font-bold text-center mb-4 text-white">
             Simple, Transparent Pricing
           </h2>
-          <p className="text-center text-gray-600 mb-16 text-lg">
+          <p className="text-center text-gray-300 mb-16 text-lg">
             Choose the plan that fits your team size. Cancel anytime.
           </p>
           <div className="grid md:grid-cols-3 gap-8">
             {/* Basic */}
-            <div className="bg-white rounded-2xl shadow-lg p-8 border-2 border-gray-200 hover:border-[#E94560] transition-all">
-              <h3 className="text-2xl font-bold mb-2 text-gray-900">Basic</h3>
+            <div className="bg-[#16213E] rounded-2xl shadow-lg p-8 border-2 border-[#0F3460] hover:border-[#E94560] transition-all">
+              <h3 className="text-2xl font-bold mb-2 text-white">Basic</h3>
               <div className="mb-6">
-                <span className="text-5xl font-bold text-gray-900">$49</span>
-                <span className="text-gray-600">/month</span>
+                <span className="text-5xl font-bold text-white">$49</span>
+                <span className="text-gray-300">/month</span>
               </div>
-              <p className="text-gray-600 mb-6">Perfect for small teams getting started</p>
+              <p className="text-gray-300 mb-6">Perfect for small teams getting started</p>
               <ul className="space-y-3 mb-8">
                 <li className="flex items-start">
                   <svg className="w-5 h-5 text-[#E94560] mr-3 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
                     <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                   </svg>
-                  <span className="text-gray-700">Up to 5 users</span>
+                  <span className="text-gray-300">Up to 5 users</span>
                 </li>
                 <li className="flex items-start">
                   <svg className="w-5 h-5 text-[#E94560] mr-3 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
                     <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                   </svg>
-                  <span className="text-gray-700">500 leads/month</span>
+                  <span className="text-gray-300">500 leads/month</span>
                 </li>
                 <li className="flex items-start">
                   <svg className="w-5 h-5 text-[#E94560] mr-3 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
                     <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                   </svg>
-                  <span className="text-gray-700">Basic CRM integration</span>
+                  <span className="text-gray-300">Basic CRM integration</span>
                 </li>
                 <li className="flex items-start">
                   <svg className="w-5 h-5 text-[#E94560] mr-3 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
                     <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                   </svg>
-                  <span className="text-gray-700">Email support</span>
+                  <span className="text-gray-300">Email support</span>
                 </li>
               </ul>
-              <button className="w-full bg-gray-900 hover:bg-gray-800 text-white font-semibold py-3 rounded-lg transition-all">
+              <button className="w-full bg-[#E94560] hover:bg-[#d63850] text-white font-semibold py-3 rounded-lg transition-all">
                 Start Free Trial
               </button>
             </div>
@@ -230,45 +230,45 @@ export default function Home() {
             </div>
 
             {/* Enterprise */}
-            <div className="bg-white rounded-2xl shadow-lg p-8 border-2 border-gray-200 hover:border-[#E94560] transition-all">
-              <h3 className="text-2xl font-bold mb-2 text-gray-900">Enterprise</h3>
+            <div className="bg-[#16213E] rounded-2xl shadow-lg p-8 border-2 border-[#0F3460] hover:border-[#E94560] transition-all">
+              <h3 className="text-2xl font-bold mb-2 text-white">Enterprise</h3>
               <div className="mb-6">
-                <span className="text-5xl font-bold text-gray-900">Custom</span>
+                <span className="text-5xl font-bold text-white">Custom</span>
               </div>
-              <p className="text-gray-600 mb-6">For large organizations</p>
+              <p className="text-gray-300 mb-6">For large organizations</p>
               <ul className="space-y-3 mb-8">
                 <li className="flex items-start">
                   <svg className="w-5 h-5 text-[#E94560] mr-3 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
                     <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                   </svg>
-                  <span className="text-gray-700">Unlimited users</span>
+                  <span className="text-gray-300">Unlimited users</span>
                 </li>
                 <li className="flex items-start">
                   <svg className="w-5 h-5 text-[#E94560] mr-3 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
                     <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                   </svg>
-                  <span className="text-gray-700">Unlimited everything</span>
+                  <span className="text-gray-300">Unlimited everything</span>
                 </li>
                 <li className="flex items-start">
                   <svg className="w-5 h-5 text-[#E94560] mr-3 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
                     <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                   </svg>
-                  <span className="text-gray-700">Dedicated account manager</span>
+                  <span className="text-gray-300">Dedicated account manager</span>
                 </li>
                 <li className="flex items-start">
                   <svg className="w-5 h-5 text-[#E94560] mr-3 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
                     <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                   </svg>
-                  <span className="text-gray-700">Custom integrations</span>
+                  <span className="text-gray-300">Custom integrations</span>
                 </li>
                 <li className="flex items-start">
                   <svg className="w-5 h-5 text-[#E94560] mr-3 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
                     <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                   </svg>
-                  <span className="text-gray-700">SLA guarantee</span>
+                  <span className="text-gray-300">SLA guarantee</span>
                 </li>
               </ul>
-              <button className="w-full bg-gray-900 hover:bg-gray-800 text-white font-semibold py-3 rounded-lg transition-all">
+              <button className="w-full bg-[#E94560] hover:bg-[#d63850] text-white font-semibold py-3 rounded-lg transition-all">
                 Contact Sales
               </button>
             </div>
@@ -277,13 +277,13 @@ export default function Home() {
       </section>
 
       {/* Testimonials */}
-      <section className="py-20 px-6 bg-gray-50">
+      <section className="py-20 px-6 bg-[#16213E]">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-4xl md:text-5xl font-bold text-center mb-16 text-gray-900">
+          <h2 className="text-4xl md:text-5xl font-bold text-center mb-16 text-white">
             Loved by Sales Teams Worldwide
           </h2>
           <div className="grid md:grid-cols-3 gap-8">
-            <div className="bg-white p-8 rounded-xl shadow-lg">
+            <div className="bg-[#1A1A2E] p-8 rounded-xl shadow-lg border border-[#0F3460]">
               <div className="flex items-center mb-4">
                 <div className="flex text-[#E94560]">
                   {[...Array(5)].map((_, i) => (
@@ -293,7 +293,7 @@ export default function Home() {
                   ))}
                 </div>
               </div>
-              <p className="text-gray-700 mb-4">
+              <p className="text-gray-300 mb-4">
                 &ldquo;SalesFlow increased our conversion rate by 43% in the first quarter. The AI follow-ups are game-changing.&rdquo;
               </p>
               <div className="flex items-center">
@@ -301,13 +301,13 @@ export default function Home() {
                   SM
                 </div>
                 <div>
-                  <p className="font-semibold text-gray-900">Sarah Mitchell</p>
-                  <p className="text-sm text-gray-600">VP of Sales, TechCorp</p>
+                  <p className="font-semibold text-white">Sarah Mitchell</p>
+                  <p className="text-sm text-gray-400">VP of Sales, TechCorp</p>
                 </div>
               </div>
             </div>
 
-            <div className="bg-white p-8 rounded-xl shadow-lg">
+            <div className="bg-[#1A1A2E] p-8 rounded-xl shadow-lg border border-[#0F3460]">
               <div className="flex items-center mb-4">
                 <div className="flex text-[#E94560]">
                   {[...Array(5)].map((_, i) => (
@@ -317,7 +317,7 @@ export default function Home() {
                   ))}
                 </div>
               </div>
-              <p className="text-gray-700 mb-4">
+              <p className="text-gray-300 mb-4">
                 &ldquo;We cut our sales cycle from 45 days to 28 days. Our team finally has time to actually sell instead of doing data entry.&rdquo;
               </p>
               <div className="flex items-center">
@@ -325,13 +325,13 @@ export default function Home() {
                   JC
                 </div>
                 <div>
-                  <p className="font-semibold text-gray-900">James Chen</p>
-                  <p className="text-sm text-gray-600">CEO, GrowthLabs</p>
+                  <p className="font-semibold text-white">James Chen</p>
+                  <p className="text-sm text-gray-400">CEO, GrowthLabs</p>
                 </div>
               </div>
             </div>
 
-            <div className="bg-white p-8 rounded-xl shadow-lg">
+            <div className="bg-[#1A1A2E] p-8 rounded-xl shadow-lg border border-[#0F3460]">
               <div className="flex items-center mb-4">
                 <div className="flex text-[#E94560]">
                   {[...Array(5)].map((_, i) => (
@@ -341,7 +341,7 @@ export default function Home() {
                   ))}
                 </div>
               </div>
-              <p className="text-gray-700 mb-4">
+              <p className="text-gray-300 mb-4">
                 &ldquo;Setup took 10 minutes. Within a week, we saw measurable improvements in response times and lead engagement.&rdquo;
               </p>
               <div className="flex items-center">
@@ -349,8 +349,8 @@ export default function Home() {
                   MP
                 </div>
                 <div>
-                  <p className="font-semibold text-gray-900">Maria Patel</p>
-                  <p className="text-sm text-gray-600">Sales Director, CloudScale</p>
+                  <p className="font-semibold text-white">Maria Patel</p>
+                  <p className="text-sm text-gray-400">Sales Director, CloudScale</p>
                 </div>
               </div>
             </div>
@@ -361,28 +361,28 @@ export default function Home() {
       {/* FAQ */}
       <section className="py-20 px-6">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-4xl md:text-5xl font-bold text-center mb-16 text-gray-900">
+          <h2 className="text-4xl md:text-5xl font-bold text-center mb-16 text-white">
             Frequently Asked Questions
           </h2>
           <div className="space-y-6">
-            <div className="bg-white p-6 rounded-xl shadow-md border border-gray-100">
-              <h3 className="text-xl font-bold mb-2 text-gray-900">How long does implementation take?</h3>
-              <p className="text-gray-700">Most teams are up and running in under 30 minutes. Connect your CRM, configure your preferences, and you&apos;re ready to go. Our onboarding team is available to help if needed.</p>
+            <div className="bg-[#16213E] p-6 rounded-xl shadow-md border border-[#0F3460]">
+              <h3 className="text-xl font-bold mb-2 text-white">How long does implementation take?</h3>
+              <p className="text-gray-300">Most teams are up and running in under 30 minutes. Connect your CRM, configure your preferences, and you&apos;re ready to go. Our onboarding team is available to help if needed.</p>
             </div>
 
-            <div className="bg-white p-6 rounded-xl shadow-md border border-gray-100">
-              <h3 className="text-xl font-bold mb-2 text-gray-900">Which CRMs do you integrate with?</h3>
-              <p className="text-gray-700">SalesFlow integrates seamlessly with Salesforce, HubSpot, Pipedrive, Zoho, and most major CRM platforms. Custom integrations are available for Enterprise customers.</p>
+            <div className="bg-[#16213E] p-6 rounded-xl shadow-md border border-[#0F3460]">
+              <h3 className="text-xl font-bold mb-2 text-white">Which CRMs do you integrate with?</h3>
+              <p className="text-gray-300">SalesFlow integrates seamlessly with Salesforce, HubSpot, Pipedrive, Zoho, and most major CRM platforms. Custom integrations are available for Enterprise customers.</p>
             </div>
 
-            <div className="bg-white p-6 rounded-xl shadow-md border border-gray-100">
-              <h3 className="text-xl font-bold mb-2 text-gray-900">Can I cancel anytime?</h3>
-              <p className="text-gray-700">Yes. There are no long-term contracts or cancellation fees. You can upgrade, downgrade, or cancel your subscription at any time from your account settings.</p>
+            <div className="bg-[#16213E] p-6 rounded-xl shadow-md border border-[#0F3460]">
+              <h3 className="text-xl font-bold mb-2 text-white">Can I cancel anytime?</h3>
+              <p className="text-gray-300">Yes. There are no long-term contracts or cancellation fees. You can upgrade, downgrade, or cancel your subscription at any time from your account settings.</p>
             </div>
 
-            <div className="bg-white p-6 rounded-xl shadow-md border border-gray-100">
-              <h3 className="text-xl font-bold mb-2 text-gray-900">Is my data secure?</h3>
-              <p className="text-gray-700">Absolutely. We use bank-level encryption (AES-256), are SOC 2 Type II certified, and are fully GDPR compliant. Your data is never shared with third parties.</p>
+            <div className="bg-[#16213E] p-6 rounded-xl shadow-md border border-[#0F3460]">
+              <h3 className="text-xl font-bold mb-2 text-white">Is my data secure?</h3>
+              <p className="text-gray-300">Absolutely. We use bank-level encryption (AES-256), are SOC 2 Type II certified, and are fully GDPR compliant. Your data is never shared with third parties.</p>
             </div>
           </div>
         </div>
@@ -430,7 +430,7 @@ export default function Home() {
             >
               Start My Free 14-Day Trial
             </button>
-            <p className="text-gray-600 text-sm mt-4">No credit card required • Full access to Pro features</p>
+            <p className="text-gray-500 text-sm mt-4">No credit card required • Full access to Pro features</p>
           </form>
         </div>
       </section>
